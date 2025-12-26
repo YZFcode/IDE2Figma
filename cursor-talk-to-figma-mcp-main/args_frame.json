@@ -1,0 +1,17 @@
+{
+  "nodes": [
+    {
+      "type": "FRAME",
+      "name": "Auto Layout Frame",
+      "x": 0,
+      "y": 0,
+      "width": 300,
+      "height": 300,
+      "fillColor": "#FFFFFF",
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "primaryAxisAlignItems": "CENTER",
+      "counterAxisAlignItems": "CENTER"
+    }
+  ]
+}

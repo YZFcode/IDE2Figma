@@ -1,0 +1,20 @@
+{
+  "device": "iPad Pro 11",
+  "orientation": "landscape",
+  "modes": ["light"],
+  "layoutTree": {
+    "type": "FRAME",
+    "name": "Simple Test",
+    "layout": "flex-col",
+    "width": 100,
+    "height": 100,
+    "children": [
+      {
+        "type": "TEXT",
+        "name": "Test Text",
+        "text": "Hello World",
+        "fontSize": 12
+      }
+    ]
+  }
+}

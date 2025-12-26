@@ -1,0 +1,183 @@
+{
+  "device": "iPad Pro 11",
+  "orientation": "landscape",
+  "modes": ["light", "dark"],
+  "layoutTree": {
+    "type": "FRAME",
+    "name": "Data Analytics Dashboard",
+    "layout": "flex-row",
+    "width": 1194,
+    "height": 834,
+    "colorToken": "bg-secondary",
+    "children": [
+      {
+        "type": "FRAME",
+        "name": "Sidebar",
+        "layout": "flex-col",
+        "width": 240,
+        "height": 834,
+        "colorToken": "bg-surface",
+        "padding": 24,
+        "itemSpacing": 32,
+        "children": [
+          {
+            "type": "TEXT",
+            "name": "Logo",
+            "text": "DataWise",
+            "fontSize": 24,
+            "colorToken": "brand-color"
+          },
+          {
+            "type": "FRAME",
+            "name": "Navigation",
+            "layout": "flex-col",
+            "itemSpacing": 16,
+            "width": 192,
+            "children": [
+              {
+                "type": "TEXT",
+                "text": "Overview",
+                "fontSize": 16,
+                "colorToken": "text-primary"
+              },
+              {
+                "type": "TEXT",
+                "text": "Reports",
+                "fontSize": 16,
+                "colorToken": "text-secondary"
+              },
+              {
+                "type": "TEXT",
+                "text": "Settings",
+                "fontSize": 16,
+                "colorToken": "text-secondary"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "FRAME",
+        "name": "Main Content",
+        "layout": "flex-col",
+        "width": 954,
+        "height": 834,
+        "padding": 32,
+        "itemSpacing": 32,
+        "children": [
+          {
+            "type": "FRAME",
+            "name": "Header",
+            "layout": "flex-row",
+            "width": 890,
+            "height": 48,
+            "primaryAxisAlignItems": "SPACE_BETWEEN",
+            "counterAxisAlignItems": "CENTER",
+            "children": [
+              {
+                "type": "TEXT",
+                "text": "Dashboard Overview",
+                "fontSize": 28,
+                "colorToken": "text-primary"
+              },
+              {
+                 "type": "FRAME",
+                 "name": "User Profile",
+                 "layout": "flex-row",
+                 "width": 40,
+                 "height": 40,
+                 "colorToken": "brand-color"
+              }
+            ]
+          },
+          {
+            "type": "FRAME",
+            "name": "Stats Row",
+            "layout": "flex-row",
+            "width": 890,
+            "height": 140,
+            "itemSpacing": 20,
+            "children": [
+              {
+                "type": "FRAME",
+                "name": "Stat Card 1",
+                "layout": "flex-col",
+                "width": 283,
+                "height": 140,
+                "colorToken": "bg-surface",
+                "padding": 20,
+                "primaryAxisAlignItems": "CENTER",
+                "children": [
+                   { "type": "TEXT", "text": "Total Users", "fontSize": 14, "colorToken": "text-secondary" },
+                   { "type": "TEXT", "text": "124,592", "fontSize": 32, "colorToken": "text-primary" }
+                ]
+              },
+              {
+                "type": "FRAME",
+                "name": "Stat Card 2",
+                "layout": "flex-col",
+                "width": 283,
+                "height": 140,
+                "colorToken": "bg-surface",
+                "padding": 20,
+                "primaryAxisAlignItems": "CENTER",
+                "children": [
+                   { "type": "TEXT", "text": "Active Sessions", "fontSize": 14, "colorToken": "text-secondary" },
+                   { "type": "TEXT", "text": "14,203", "fontSize": 32, "colorToken": "text-primary" }
+                ]
+              },
+              {
+                "type": "FRAME",
+                "name": "Stat Card 3",
+                "layout": "flex-col",
+                "width": 283,
+                "height": 140,
+                "colorToken": "bg-surface",
+                "padding": 20,
+                "primaryAxisAlignItems": "CENTER",
+                "children": [
+                   { "type": "TEXT", "text": "Conversion Rate", "fontSize": 14, "colorToken": "text-secondary" },
+                   { "type": "TEXT", "text": "3.45%", "fontSize": 32, "colorToken": "text-primary" }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "FRAME",
+            "name": "Charts Area",
+            "layout": "flex-row",
+            "width": 890,
+            "height": 400,
+            "itemSpacing": 20,
+            "children": [
+              {
+                "type": "FRAME",
+                "name": "Main Chart",
+                "width": 580,
+                "height": 400,
+                "colorToken": "bg-surface",
+                "layout": "flex-col",
+                "padding": 20,
+                "children": [
+                   { "type": "TEXT", "text": "Revenue Growth", "fontSize": 18, "colorToken": "text-primary" }
+                ]
+              },
+              {
+                "type": "FRAME",
+                "name": "Secondary Chart",
+                "width": 290,
+                "height": 400,
+                "colorToken": "bg-surface",
+                "layout": "flex-col",
+                "padding": 20,
+                "children": [
+                   { "type": "TEXT", "text": "Device Usage", "fontSize": 18, "colorToken": "text-primary" }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "layoutTree": {
+    "type": "FRAME",
+    "layout": "flex-col",
+    "width": 1440,
+    "height": 1200,
+    "name": "Photographer Portfolio",
+    "fillColor": "#FFFFFF",
+    "children": [
+      {
+        "type": "FRAME",
+        "name": "Header",
+        "layout": "flex-row",
+        "width": 1440,
+        "height": 100,
+        "fillColor": "#FFFFFF",
+        "primaryAxisAlignItems": "SPACE_BETWEEN",
+        "counterAxisAlignItems": "CENTER",
+        "padding": 40,
+        "children": [
+          {
+            "type": "TEXT",
+            "text": "LUMOS",
+            "fontSize": 24,
+            "fontWeight": "Bold",
+            "fillColor": "#000000"
+          },
+          {
+            "type": "FRAME",
+            "layout": "flex-row",
+            "itemSpacing": 40,
+            "children": [
+              { "type": "TEXT", "text": "Portfolio", "fontSize": 16, "fillColor": "#333333" },
+              { "type": "TEXT", "text": "Stories", "fontSize": 16, "fillColor": "#333333" },
+              { "type": "TEXT", "text": "About", "fontSize": 16, "fillColor": "#333333" },
+              { "type": "TEXT", "text": "Contact", "fontSize": 16, "fillColor": "#333333" }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "FRAME",
+        "name": "Hero Section",
+        "width": 1440,
+        "height": 700,
+        "fillColor": "#E5E5E5",
+        "imageUrl": "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=1440&q=80",
+        "layout": "flex-col",
+        "primaryAxisAlignItems": "CENTER",
+        "counterAxisAlignItems": "CENTER",
+        "itemSpacing": 24,
+        "children": [
+          {
+            "type": "TEXT",
+            "text": "CAPTURING LIGHT & SOUL",
+            "fontSize": 64,
+            "fontWeight": "Bold",
+            "fillColor": "#FFFFFF",
+            "shadow": true
+          },
+          {
+            "type": "TEXT",
+            "text": "Visual Storytelling by John Doe",
+            "fontSize": 24,
+            "fillColor": "#F0F0F0",
+            "shadow": true
+          },
+          {
+            "type": "FRAME",
+            "name": "CTA Button",
+            "layout": "flex-row",
+            "padding": 16,
+            "cornerRadius": 8,
+            "fillColor": "#FFFFFF",
+            "children": [
+              {
+                "type": "TEXT",
+                "text": "View Latest Work",
+                "fontSize": 16,
+                "fontWeight": "Bold",
+                "fillColor": "#000000"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "FRAME",
+        "name": "Gallery Section",
+        "layout": "flex-col",
+        "width": 1440,
+        "padding": 80,
+        "itemSpacing": 60,
+        "fillColor": "#FAFAFA",
+        "children": [
+          {
+            "type": "TEXT",
+            "text": "Selected Works",
+            "fontSize": 32,
+            "fontWeight": "Bold",
+            "textAlign": "Center",
+            "fillColor": "#000000"
+          },
+          {
+            "type": "FRAME",
+            "layout": "flex-row",
+            "width": 1280,
+            "itemSpacing": 40,
+            "primaryAxisAlignItems": "CENTER",
+            "children": [
+              {
+                "type": "FRAME",
+                "layout": "flex-col",
+                "itemSpacing": 16,
+                "children": [
+                  { "type": "RECTANGLE", "width": 400, "height": 500, "imageUrl": "https://images.unsplash.com/photo-1554048612-387768052bf7?w=600&q=80", "cornerRadius": 4 },
+                  { "type": "TEXT", "text": "Portraits", "fontSize": 18, "fontWeight": "Medium" }
+                ]
+              },
+              {
+                "type": "FRAME",
+                "layout": "flex-col",
+                "itemSpacing": 16,
+                "children": [
+                  { "type": "RECTANGLE", "width": 400, "height": 500, "imageUrl": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=600&q=80", "cornerRadius": 4 },
+                  { "type": "TEXT", "text": "Landscape", "fontSize": 18, "fontWeight": "Medium" }
+                ]
+              },
+              {
+                "type": "FRAME",
+                "layout": "flex-col",
+                "itemSpacing": 16,
+                "children": [
+                  { "type": "RECTANGLE", "width": 400, "height": 500, "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=600&q=80", "cornerRadius": 4 },
+                  { "type": "TEXT", "text": "Events", "fontSize": 18, "fontWeight": "Medium" }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "FRAME",
+        "name": "Footer",
+        "layout": "flex-col",
+        "width": 1440,
+        "height": 200,
+        "fillColor": "#111111",
+        "primaryAxisAlignItems": "CENTER",
+        "counterAxisAlignItems": "CENTER",
+        "itemSpacing": 20,
+        "children": [
+          { "type": "TEXT", "text": "LUMOS PHOTOGRAPHY", "fontSize": 20, "fontWeight": "Bold", "fillColor": "#FFFFFF" },
+          { "type": "TEXT", "text": "© 2024 All Rights Reserved", "fontSize": 14, "fillColor": "#888888" }
+        ]
+      }
+    ]
+  },
+  "device": "Desktop",
+  "modes": ["light"],
+  "orientation": "landscape"
+}

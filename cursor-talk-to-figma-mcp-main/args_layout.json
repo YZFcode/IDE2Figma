@@ -1,0 +1,66 @@
+{
+  "device": "iPhone 14",
+  "modes": ["light", "dark"],
+  "layoutTree": {
+    "type": "FRAME",
+    "name": "Login Screen",
+    "layout": "flex-col",
+    "width": 390,
+    "height": 844,
+    "colorToken": "bg-surface",
+    "itemSpacing": 20,
+    "padding": 40,
+    "primaryAxisAlignItems": "CENTER",
+    "counterAxisAlignItems": "CENTER",
+    "children": [
+      {
+        "type": "TEXT",
+        "name": "Title",
+        "text": "Welcome Back",
+        "fontSize": 32,
+        "colorToken": "text-primary"
+      },
+      {
+        "type": "FRAME",
+        "name": "Input Group",
+        "layout": "flex-col",
+        "itemSpacing": 10,
+        "width": 310,
+        "children": [
+           {
+             "type": "RECTANGLE",
+             "name": "Input Field 1",
+             "width": 310,
+             "height": 50,
+             "colorToken": "bg-secondary"
+           },
+           {
+             "type": "RECTANGLE",
+             "name": "Input Field 2",
+             "width": 310,
+             "height": 50,
+             "colorToken": "bg-secondary"
+           }
+        ]
+      },
+      {
+        "type": "FRAME",
+        "name": "Button",
+        "layout": "flex-row",
+        "width": 310,
+        "height": 50,
+        "colorToken": "brand-color",
+        "primaryAxisAlignItems": "CENTER",
+        "counterAxisAlignItems": "CENTER",
+        "children": [
+          {
+            "type": "TEXT",
+            "text": "Login",
+            "fontSize": 16,
+            "colorToken": "text-primary"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "device": "Desktop",
+  "modes": ["light", "dark"],
+  "layoutTree": {
+    "type": "FRAME",
+    "name": "Desktop Dashboard",
+    "layout": "flex-row",
+    "width": 1440,
+    "height": 1024,
+    "colorToken": "bg-surface",
+    "children": [
+      {
+        "type": "FRAME",
+        "name": "Sidebar",
+        "layout": "flex-col",
+        "width": 250,
+        "height": 1024,
+        "colorToken": "bg-secondary",
+        "padding": 20,
+        "itemSpacing": 20,
+        "children": [
+            { "type": "TEXT", "text": "Dashboard", "fontSize": 20, "colorToken": "text-primary" },
+            { "type": "TEXT", "text": "Analytics", "fontSize": 16, "colorToken": "text-secondary" },
+            { "type": "TEXT", "text": "Settings", "fontSize": 16, "colorToken": "text-secondary" }
+        ]
+      },
+      {
+        "type": "FRAME",
+        "name": "Main Content",
+        "layout": "flex-col",
+        "width": 1190,
+        "height": 1024,
+        "padding": 40,
+        "itemSpacing": 30,
+        "children": [
+           { "type": "TEXT", "text": "Overview", "fontSize": 32, "colorToken": "text-primary" },
+           {
+             "type": "FRAME",
+             "name": "Cards Row",
+             "layout": "flex-row",
+             "width": 1110,
+             "itemSpacing": 20,
+             "children": [
+               { "type": "RECTANGLE", "width": 350, "height": 200, "colorToken": "brand-color" },
+               { "type": "RECTANGLE", "width": 350, "height": 200, "colorToken": "bg-secondary" },
+               { "type": "RECTANGLE", "width": 350, "height": 200, "colorToken": "bg-secondary" }
+             ]
+           }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "device": "iPhone 14",
+  "orientation": "portrait",
+  "modes": ["light", "dark"],
+  "layoutTree": {
+    "type": "FRAME",
+    "name": "Login Screen",
+    "layout": "flex-col",
+    "width": 390,
+    "height": 844,
+    "colorToken": "bg-surface",
+    "padding": 32,
+    "itemSpacing": 40,
+    "primaryAxisAlignItems": "CENTER",
+    "children": [
+      {
+        "type": "FRAME",
+        "name": "Header Section",
+        "layout": "flex-col",
+        "width": 326,
+        "itemSpacing": 12,
+        "counterAxisAlignItems": "CENTER",
+        "children": [
+          {
+            "type": "FRAME",
+            "name": "Logo",
+            "width": 64,
+            "height": 64,
+            "cornerRadius": 16,
+            "colorToken": "brand-color"
+          },
+          {
+            "type": "TEXT",
+            "text": "Welcome Back",
+            "fontSize": 28,
+            "fontWeight": "Bold",
+            "colorToken": "text-primary",
+            "textAlign": "CENTER"
+          },
+          {
+            "type": "TEXT",
+            "text": "Please sign in to continue",
+            "fontSize": 16,
+            "colorToken": "text-secondary",
+            "textAlign": "CENTER"
+          }
+        ]
+      },
+      {
+        "type": "FRAME",
+        "name": "Form Section",
+        "layout": "flex-col",
+        "width": 326,
+        "itemSpacing": 24,
+        "children": [
+          {
+            "type": "FRAME",
+            "name": "Email Field",
+            "layout": "flex-col",
+            "width": 326,
+            "itemSpacing": 8,
+            "children": [
+              {
+                "type": "TEXT",
+                "text": "Email Address",
+                "fontSize": 14,
+                "fontWeight": "Medium",
+                "colorToken": "text-secondary"
+              },
+              {
+                "type": "FRAME",
+                "name": "Input",
+                "layout": "flex-row",
+                "width": 326,
+                "height": 48,
+                "padding": 12,
+                "cornerRadius": 8,
+                "strokeWeight": 1,
+                "strokeColorToken": "border-default",
+                "colorToken": "bg-surface",
+                "children": [
+                  {
+                    "type": "TEXT",
+                    "text": "john@example.com",
+                    "fontSize": 16,
+                    "colorToken": "text-primary"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "FRAME",
+            "name": "Password Field",
+            "layout": "flex-col",
+            "width": 326,
+            "itemSpacing": 8,
+            "children": [
+              {
+                "type": "TEXT",
+                "text": "Password",
+                "fontSize": 14,
+                "fontWeight": "Medium",
+                "colorToken": "text-secondary"
+              },
+              {
+                "type": "FRAME",
+                "name": "Input",
+                "layout": "flex-row",
+                "width": 326,
+                "height": 48,
+                "padding": 12,
+                "cornerRadius": 8,
+                "strokeWeight": 1,
+                "strokeColorToken": "border-default",
+                "colorToken": "bg-surface",
+                "children": [
+                  {
+                    "type": "TEXT",
+                    "text": "••••••••",
+                    "fontSize": 16,
+                    "colorToken": "text-primary"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "FRAME",
+            "name": "Forgot Password",
+            "layout": "flex-row",
+            "width": 326,
+            "primaryAxisAlignItems": "MAX",
+            "children": [
+              {
+                "type": "TEXT",
+                "text": "Forgot Password?",
+                "fontSize": 14,
+                "colorToken": "brand-color",
+                "fontWeight": "Medium"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "FRAME",
+        "name": "Actions",
+        "layout": "flex-col",
+        "width": 326,
+        "itemSpacing": 16,
+        "children": [
+          {
+            "type": "FRAME",
+            "name": "Login Button",
+            "layout": "flex-row",
+            "width": 326,
+            "height": 52,
+            "cornerRadius": 26,
+            "colorToken": "brand-color",
+            "primaryAxisAlignItems": "CENTER",
+            "counterAxisAlignItems": "CENTER",
+            "children": [
+              {
+                "type": "TEXT",
+                "text": "Sign In",
+                "fontSize": 16,
+                "fontWeight": "Bold",
+                "colorToken": "text-inverse"
+              }
+            ]
+          },
+          {
+            "type": "FRAME",
+            "name": "Register Button",
+            "layout": "flex-row",
+            "width": 326,
+            "height": 52,
+            "cornerRadius": 26,
+            "strokeWeight": 1,
+            "strokeColorToken": "border-default",
+            "primaryAxisAlignItems": "CENTER",
+            "counterAxisAlignItems": "CENTER",
+            "children": [
+              {
+                "type": "TEXT",
+                "text": "Create Account",
+                "fontSize": 16,
+                "fontWeight": "Bold",
+                "colorToken": "text-primary"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

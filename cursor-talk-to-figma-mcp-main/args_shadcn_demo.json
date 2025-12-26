@@ -1,0 +1,112 @@
+{
+  "device": "iPhone 14",
+  "orientation": "portrait",
+  "modes": ["light", "dark"],
+  "layoutTree": {
+    "type": "FRAME",
+    "name": "Shadcn UI Demo",
+    "layout": "flex-col",
+    "width": 390,
+    "height": 844,
+    "colorToken": "bg-background",
+    "padding": 24,
+    "itemSpacing": 24,
+    "children": [
+      {
+        "type": "FRAME",
+        "name": "Header",
+        "layout": "flex-row",
+        "width": 342,
+        "primaryAxisAlignItems": "SPACE_BETWEEN",
+        "counterAxisAlignItems": "CENTER",
+        "children": [
+          {
+            "type": "TEXT",
+            "text": "Profile",
+            "fontSize": 24,
+            "fontWeight": "Bold",
+            "colorToken": "text-primary"
+          },
+          {
+            "type": "ELLIPSE",
+            "name": "Avatar",
+            "width": 40,
+            "height": 40,
+            "imageUrl": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=200&h=200&fit=crop"
+          }
+        ]
+      },
+      {
+        "type": "FRAME",
+        "name": "Card Component",
+        "layout": "flex-col",
+        "width": 342,
+        "colorToken": "bg-card",
+        "strokeColorToken": "border-default",
+        "strokeWeight": 1,
+        "cornerRadius": 8,
+        "shadow": true,
+        "padding": 0,
+        "children": [
+          {
+             "type": "RECTANGLE",
+             "name": "Cover Image",
+             "width": 342,
+             "height": 180,
+             "imageUrl": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&q=80"
+          },
+          {
+            "type": "FRAME",
+            "name": "Card Content",
+            "layout": "flex-col",
+            "padding": 16,
+            "itemSpacing": 8,
+            "width": 342,
+            "children": [
+               {
+                 "type": "TEXT",
+                 "text": "Beautiful Landscapes",
+                 "fontSize": 18,
+                 "fontWeight": "SemiBold",
+                 "colorToken": "text-primary"
+               },
+               {
+                 "type": "TEXT",
+                 "text": "Explore the most stunning views from around the world. Curated just for you.",
+                 "fontSize": 14,
+                 "colorToken": "text-muted"
+               }
+            ]
+          },
+          {
+            "type": "FRAME",
+            "name": "Card Footer",
+            "layout": "flex-row",
+            "padding": 16,
+            "width": 342,
+            "primaryAxisAlignItems": "MAX",
+            "children": [
+              {
+                "type": "FRAME",
+                "name": "Button",
+                "layout": "flex-row",
+                "padding": 12,
+                "colorToken": "bg-primary",
+                "cornerRadius": 8,
+                "children": [
+                  {
+                    "type": "TEXT",
+                    "text": "View Details",
+                    "fontSize": 14,
+                    "fontWeight": "Medium",
+                    "colorToken": "text-inverse"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
